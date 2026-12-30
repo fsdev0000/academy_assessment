@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Team Assessment Overview - Bilal</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header><nav>
+    <strong><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+      <rect width="34" height="34" rx="9"/>
+      <path d="M6 14 17 8 28 14 17 20Z M10 18V23L17 26 24 23V18L17 22Z" fill="white"/>
+    </svg>Enterprise Academy - Bilal</strong>
+    <button id="logout" hidden>Sign out</button>
+  </nav></header>
+  <main>
+    <h1>Team Assessment Overview</h1>
+    <p id="context"></p>
+    <p role="status" id="message">Loading assessments…</p>
+    <button id="retry" hidden>Try again</button>
+    <form hidden>
+      <h2>Manager sign-in</h2>
+      <label for="code">Enter the access code from the local server terminal.</label>
+      <input id="code" type="password" required maxlength="16" autocomplete="off">
+      <button>Sign in</button>
+    </form>
+    <section hidden>
+      <h2>Completed assessments <span id="count"></span></h2>
+      <div class="scroll">
+        <table aria-label="Completed assessments">
+          <thead><tr><th>Employee</th><th>Assessment</th><th>Completion date ↓</th><th>Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

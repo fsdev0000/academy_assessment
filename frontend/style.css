@@ -1,0 +1,158 @@
+* {
+	box-sizing: border-box;
+}
+body {
+	margin: 0;
+	background: #f5f7f9;
+	color: #18283b;
+	font:
+		15px/1.5 system-ui,
+		sans-serif;
+}
+header {
+	background: white;
+	border-bottom: 1px solid #dde4ea;
+}
+nav,
+main {
+	width: min(1040px, 92%);
+	margin: auto;
+}
+nav,
+strong {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+nav {
+	height: 72px;
+	justify-content: space-between;
+}
+strong {
+	font-size: 18px;
+	letter-spacing: -0.5px;
+}
+h1 {
+	margin: 48px 0 4px;
+	font-size: clamp(26px, 4vw, 34px);
+	letter-spacing: -1px;
+}
+p,
+label {
+	color: #536476;
+	margin: 0 0 26px;
+}
+p:empty {
+	display: none;
+}
+form,
+section {
+	background: white;
+	border: 1px solid #dfe5eb;
+	border-radius: 14px;
+	box-shadow: 0 3px 9px #13244006;
+	overflow: hidden;
+}
+form {
+	max-width: 440px;
+	padding: 26px;
+	margin-top: 24px;
+}
+h2 {
+	margin: 0;
+	font-size: 18px;
+	letter-spacing: -0.4px;
+}
+form h2 {
+	margin-bottom: 12px;
+}
+input,
+button {
+	font: inherit;
+	padding: 9px 14px;
+	border: 1px solid #ccd6df;
+	border-radius: 8px;
+}
+input {
+	display: block;
+	width: 100%;
+	margin: 14px 0;
+}
+button {
+	cursor: pointer;
+	background: #0a8ddb;
+	color: white;
+	font-weight: 600;
+}
+nav button {
+	background: white;
+	color: #365060;
+	font-size: 14px;
+}
+button:hover {
+	filter: brightness(0.92);
+}
+section {
+	margin-bottom: 40px;
+}
+section h2 {
+	padding: 21px 24px;
+}
+.scroll {
+	overflow: auto;
+}
+table {
+	width: 100%;
+	text-align: left;
+	border-collapse: collapse;
+	white-space: nowrap;
+}
+th,
+td {
+	padding: 16px 24px;
+	border-top: 1px solid #e8edf1;
+}
+th {
+	font-size: 13px;
+	padding-block: 12px;
+	background: #f8fafb;
+	color: #526375;
+}
+td:first-child {
+	font-weight: 600;
+}
+td:nth-child(3) {
+	color: #526375;
+}
+span {
+	background: #e2f6ee;
+	color: #10674c;
+	border-radius: 20px;
+	padding: 5px 10px;
+	font-size: 13px;
+	font-weight: 600;
+}
+#count {
+	margin-left: 6px;
+	background: #edf1f6;
+	color: #405870;
+}
+td span:before {
+	content: "✓ ";
+	font-weight: bold;
+}
+@media (max-width: 600px) {
+	th,
+	td {
+		padding: 12px;
+	}
+	strong {
+		font-size: 15px;
+	}
+	h1 {
+		margin-top: 28px;
+	}
+}
+svg rect {
+	fill: #0a8ddb;
+}
